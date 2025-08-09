@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+</head>
+<body>
+   <center>    
+<h1>Contact Form</h1>
+   </center>
+    <center>
+   <form action="">
+      Your Name <input type="text" placeholder="capital letters"/> Father Name <input type="text" placeholder="capital letters"/> Age <input type="date"/>
+      Married <input type="radio"/> Unmarried <input type="radio"/>
+      Pakistani <input type="checkbox"/> Non-Pakistani <input type="checkbox"/>
+      <input type="reset"/>
+
+
+    </form><br><br><br>
+<form action="">
+   <input type="email" required placeholder="Enter Email"/>
+   <input type="number" required placeholder="Enter Mobile Number"/>
+   About <textarea required placeholder="Describe Yourself" cols="80" rows="5"></textarea>
+      <input type="reset">
+   <br><br><br><br><br><button>Submit</button>
+
+
+
+   
+</form>
+</center>
+</body>
+</html>

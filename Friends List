@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends List</title>
+</head>
+<body>
+   <center> 
+    <h1>Friends List</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Sr No.</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Qualification</th>
+                <th>Profession</th>
+
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>M.Mudassir</td>
+                <td>22</td>
+                <td>Graduation</td>
+                <td>OTT</td>
+            </tr>
+             <tr>
+                <td>2</td>
+                <td>M.Hamid</td>
+                <td>25</td>
+                <td>Master</td>
+                <td>Software Engineer</td>
+            </tr>
+             <tr>
+                <td>3</td>
+                <td>M.Aqib</td>
+                <td>25</td>
+                <td>Master</td>
+                <td>Business Men</td>
+            </tr>
+             <tr>
+                <td>4</td>
+                <td>M.Umair</td>
+                <td>21</td>
+                <td>Fsc</td>
+                <td>Job Holder</td>
+            </tr>
+             <tr>
+                <td>5</td>
+                <td>Ali Shan</td>
+                <td>24</td>
+                <td>Matric</td>
+                <td>Job Holder</td>
+            </tr>
+             <tr>
+                <td>6</td>
+                <td>M.Awais</td>
+                <td>26</td>
+                <td>Graduation</td>
+                <td>Mobile Hardware Expert</td>
+            </tr>
+             <tr>
+                <td>7</td>
+                <td>M.Ahmad</td>
+                <td>26</td>
+                <td>Graduation</td>
+                <td>Job Holder</td>
+            </tr>
+             <tr>
+                <td>8</td>
+                <td>M.Asad</td>
+                <td>25</td>
+                <td>Graduation</td>
+                <td>Job Holder</td>
+            </tr>
+             <tr>
+                <td>9</td>
+                <td>Rafaqat Ali</td>
+                <td>26</td>
+                <td>Fsc</td>
+                <td>Contractor</td>
+            </tr>
+             <tr>
+                <td>10</td>
+                <td>M.Shahzad</td>
+                <td>29</td>
+                <td>Graduation</td>
+                <td>Graphic Designer</td>
+            </tr>
+        </tbody>
+    </table>
+   </center>
+</body>
+</html>
